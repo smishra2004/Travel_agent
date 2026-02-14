@@ -1,0 +1,14 @@
+ipykernel
+langchain
+langchain-openai
+langgraph
+langgraph-checkpoint
+langgraph-checkpoint-redis
+pydantic
+python-dotenv
+redis
+sentence-transformers
+torch
+langchain-huggingface
+langchain-community
+langchain-ollama
